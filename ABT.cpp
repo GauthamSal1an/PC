@@ -9,6 +9,9 @@ class Alpha{
             cout<<"Alpha constructor"<<endl;
             n1 = x;
         }
+        void get_Alpha(){
+            cout<<"n1:"<<n1;
+         }
 };
 
 class Beta{
@@ -18,6 +21,9 @@ class Beta{
         Beta(int x){
             cout<<"Beta constructor"<<endl;
             n2 = x;
+        }
+        void get_Beta(){
+            cout<<"n2:"<<n2;
         }
 };
 
@@ -31,14 +37,14 @@ class Theta: public Alpha, public Beta{
             cout<<"Theta constructor"<<endl;
             n3 = z;
         }
-        void display(){
-            cout<<"n1: "<<n1<<endl;
-            cout<<"n2: "<<n2<<endl;
+        void get_Theta(){
             cout<<"n3: "<<n3<<endl;
         }
 };
 
 int main(){
     Theta t1(1, 2, 3);
-    t1.display();
+    t1.get_Alpha();
+    t1.get_Beta();
+    t1.get_Theta();
 }
